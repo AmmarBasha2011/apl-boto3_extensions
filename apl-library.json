@@ -1,0 +1,20 @@
+{
+  "name": "boto3_extensions",
+  "package": "boto3-extensions",
+  "version": "1.0.0",
+  "title": "مكتبة boto3_extensions للغة APL",
+  "description": "مكتبة boto3_extensions للغة APL. كلمات عربية للغة APL تلف حزمة boto3_extensions.",
+  "entry": "boto3_extensions_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "boto3-extensions"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "boto3_extensions"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-boto3_extensions"
+}
